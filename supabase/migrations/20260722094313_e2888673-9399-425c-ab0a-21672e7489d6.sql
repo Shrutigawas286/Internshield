@@ -1,0 +1,1 @@
+DROP POLICY IF EXISTS "Anyone can view scam reports" ON public.scam_reports; REVOKE SELECT ON public.scam_reports FROM anon; REVOKE SELECT ON public.scam_reports FROM authenticated;
