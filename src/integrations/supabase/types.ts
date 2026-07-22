@@ -14,7 +14,51 @@ export type Database = {
   }
   public: {
     Tables: {
-      [_ in never]: never
+      scam_reports: {
+        Row: {
+          ai_explanation: string | null
+          company_name: string | null
+          fraud_indicators: Json
+          id: string
+          offer_text: string
+          recruiter_email: string | null
+          recruiter_phone: string | null
+          reported_at: string
+          risk_level: string
+          risk_score: number
+          status: string
+          user_comments: string | null
+        }
+        Insert: {
+          ai_explanation?: string | null
+          company_name?: string | null
+          fraud_indicators?: Json
+          id?: string
+          offer_text: string
+          recruiter_email?: string | null
+          recruiter_phone?: string | null
+          reported_at?: string
+          risk_level: string
+          risk_score: number
+          status?: string
+          user_comments?: string | null
+        }
+        Update: {
+          ai_explanation?: string | null
+          company_name?: string | null
+          fraud_indicators?: Json
+          id?: string
+          offer_text?: string
+          recruiter_email?: string | null
+          recruiter_phone?: string | null
+          reported_at?: string
+          risk_level?: string
+          risk_score?: number
+          status?: string
+          user_comments?: string | null
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never
