@@ -35,7 +35,7 @@ export const Route = createFileRoute("/")({
       {
         property: "og:description",
         content:
-          "Paste any suspicious internship offer and get an AI-powered risk analysis with clear, explainable red flags.",
+          "AI-powered detector that spots fake internship and job offers in seconds. Paste any offer to get a risk score, red flags, and safety recommendations.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

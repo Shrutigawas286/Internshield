@@ -77,14 +77,18 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
+      { title: "ScamShield — Fake Internship Offer Detector" },
+      { name: "description", content: "AI-powered detector that spots fake internship and job offers in seconds. Paste any offer to get a risk score, red flags, and safety recommendations." },
       { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      { property: "og:title", content: "ScamShield — Fake Internship Offer Detector" },
+      { property: "og:description", content: "AI-powered detector that spots fake internship and job offers in seconds. Paste any offer to get a risk score, red flags, and safety recommendations." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:site", content: "@Lovable" },
+      { name: "twitter:title", content: "ScamShield — Fake Internship Offer Detector" },
+      { name: "twitter:description", content: "AI-powered detector that spots fake internship and job offers in seconds. Paste any offer to get a risk score, red flags, and safety recommendations." },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/e36ecca9-d143-4698-a365-57be7f4cf8c2/id-preview-5f48233d--e2a6cff6-591d-419b-a284-18894e119c25.lovable.app-1784712575688.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/e36ecca9-d143-4698-a365-57be7f4cf8c2/id-preview-5f48233d--e2a6cff6-591d-419b-a284-18894e119c25.lovable.app-1784712575688.png" },
     ],
     links: [
       {
